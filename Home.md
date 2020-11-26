@@ -6,10 +6,10 @@ The x86webEmulator is an emulator for a simplified x86 instruction set. It provi
 
 # Table of Contents
 
-1. Core Syntax 
-> 1. Supported Commands
-> 2. Number formats
-> 3. Constant formats
+1. [[Core Syntax]]
+> 1. [[Supported Commands]]
+> 2. [[Number formats]]
+> 3. [[Data formats]]
 2. Libary features
 3. Modular IO
  
